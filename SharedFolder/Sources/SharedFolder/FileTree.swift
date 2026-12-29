@@ -1,3 +1,11 @@
+// Origin credit: Previous NeXT Emulator (r1901, https://sourceforge.net/projects/previous/).
+// An earlier version opened unreadable files by changing their mode and folded 64-bit file numbers
+// by exclusive-or, as src/slirp/rpc/vfs.c:323-335 and 378-381 do; MacXT commit 1e6f3bf records
+// both as Previous's and removed them. src/slirp/rpc/vfs.c:4-5 says: "Created by Simon Schubiger",
+// "Rewritten in C by Andreas Grabher".
+// This records where the code began; it has been rewritten since. Evidence and limits: MacXT's
+// Documentation/PREVIOUS_SOURCE_ATTRIBUTION_2026-12-29.md. Notices and references below still apply.
+//
 // The shared folder as the Mac has it: files by keys that last, and what can be done to them.
 // From CLEANROOM_SPEC.md, sections 2 and 4.
 // Manual: macOS: fsgetpath(2), rename(2), utimensat(2) and their kind.
