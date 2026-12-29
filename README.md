@@ -1,9 +1,21 @@
 # MacXTPlus
 
+## License and attribution
+
+**MacXT is based on Previous NeXT Emulator.** This package is part of the
+MacXT project and is distributed under **GPL-2.0-or-later**; see [LICENSE](LICENSE).
+Previous is by Andreas Grabher, Simon Schubiger, Gilles Fétis and its contributors.
+See [Previous](https://previous.nextcommunity.net/) and its
+[source](https://sourceforge.net/projects/previous/).
+
+The separate M68K package retains its existing MIT license and is not relicensed.
+Existing third-party copyright and license notices remain applicable.
+No NeXT ROM or operating-system license is granted by this project.
+
 MacXTPlus contains the MacXT project's original host integrations, guest extensions,
 and patch implementations for NeXTSTEP 3.3 and OPENSTEP 4.2. This is the patching and
 integration code, not a distribution of either operating system. Guest images and
-ROMs must be supplied separately; the package's MIT license covers its code, not
+ROMs must be supplied separately; the package's GPL-2.0-or-later license covers its code, not
 the guest software it modifies. Source origins and internal adaptations are recorded
 in each module's notices and provenance records and in `THIRD_PARTY_NOTICES.md`.
 
